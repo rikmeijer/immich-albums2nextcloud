@@ -1,7 +1,5 @@
 <?php
 
-// usage: /usr/bin/php migrate.php <username>
-
 require __DIR__ . '/vendor/autoload.php';
 
 ### configuration ###
